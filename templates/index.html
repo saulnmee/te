@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mi proyecto Cocodrilo</title>
+        <link rel="stylesheet" href="{{url_for('static', filename='css/styles.css')}}">
+    </head>
+    <body>
+        <div class="contenedor">
+            <h1>Bienvenido al sorteo</h1>
+            <label>Ingresa tu nombre:</label>
+            <input type="text">
+            <button class="boton-formulario">Aceptar</button>
+            
+            <a href="{{ url_for('sorteo')}}">Haz clic aqui para empezar el sorteo</a>
+        
+        </div> 
+    </body>
+
+</html>
